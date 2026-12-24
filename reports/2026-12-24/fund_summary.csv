@@ -1,0 +1,184 @@
+code,fund_isin,fund_name,sfdr_article,stated_exclusions,esg_name,factsheet,as_of,lines,HIGH,INFO,LOW,MEDIUM
+400x-gy,IE000Q4EBR54,State Street® SPDR® S&P® 400 U.S. Mid Cap Leaders UCITS ETF (Acc),8,"controversial_weapons,thermal_coal,tobacco,ungc_conduct",True,True,2026-12-23,179,0,0,0,0
+cd1-gy,IE00020O1MD6,comdirect S&P All World State Street UCITS ETF (Acc),,,False,True,2026-12-23,2149,0,1,0,0
+come-im,IE0004HE5624,State Street® SPDR® Commodity EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,33,0,1,0,0
+dfsv-gy,IE0008GRJRO8,State Street® SPDR® S&P Europe Defense Vision UCITS ETF (Acc),,,False,True,2026-12-23,30,0,1,0,0
+ecld-im,IE00023TJXR9,State Street® Blackstone Euro AAA CLO UCITS ETF (Dist),,,False,False,2026-12-23,80,0,1,0,0
+eclpx-i2,IE000Q8ZHWI1,State Street® Blackstone Euro AAA CLO GBP Hdg UCITS ETF (Dist),,,False,True,2026-12-23,80,0,1,0,0
+ero-fp,IE00BKWQ0Q14,State Street® SPDR® MSCI Europe UCITS ETF,,,False,True,2026-12-23,377,0,1,0,0
+etip-im,IE000EKG45L0,State Street® SPDR® Bloomberg U.S. TIPS EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,50,0,1,0,0
+gcvc-se,IE00BDT6FS23,State Street® SPDR® FTSE Global Convertible Bond CHF Hdg UCITS ETF (Acc),,,False,True,2026-12-23,409,0,1,0,0
+gcvgx-i2,IE00BDT6FT30,State Street® SPDR® FTSE Global Convertible Bond GBP Hdg UCITS ETF (Dist),,,False,True,2026-12-23,409,0,1,0,0
+gcvux-i2,IE000W566ZX2,State Street® SPDR FTSE® Global Convertible Bond USD Hdg UCITS ETF (Acc),,,False,True,2026-12-23,409,0,1,0,0
+gdsf-gy,IE000KBUL630,State Street® Global Dividend Spotlight Active Equity UCITS ETF (Acc),8,"controversial_weapons,thermal_coal,tobacco,ungc_conduct",False,True,2026-12-23,38,0,0,0,0
+geld-gy,IE000VAPFMZ3,comdirect Euro Zins State Street UCITS ETF (Acc),,,False,False,2026-12-23,37,0,1,0,0
+glac-se,IE00BF1QPK61,State Street® SPDR® Bloomberg Global Aggregate Bond CHF Hdg UCITS ETF (Acc),,,False,True,2026-12-23,9899,0,1,0,0
+gova-im,IE00BMYHQM42,State Street® SPDR® Bloomberg Euro Government Bond UCITS ETF (Acc),,,False,True,2026-12-23,414,0,1,0,0
+jnka-fp,IE0002OP0LA0,State Street® SPDR® Bloomberg Euro High Yield Bond UCITS ETF (Acc),,,False,True,2026-12-23,491,0,1,0,0
+ksab-gy,IE000QRDCYW2,State Street® SPDR® J.P. Morgan Saudi Arabia Aggregate Bond UCITS ETF (Acc),,,False,True,2026-12-23,78,0,1,0,0
+lutax-i2,IE0005KI2KD2,State Street® SPDR® Bloomberg 10+ Year U.S. Treasury Bond UCITS ETF (Acc),,,False,True,2026-12-23,91,0,1,0,0
+qdev-gy,IE000IISJT64,State Street® SPDR® S&P Developed Quality Aristocrats UCITS ETF (Acc),,,False,True,2026-12-23,100,0,1,0,0
+qpeu-im,IE000ZEOCR03,State Street® SPDR® S&P Europe Quality Aristocrats UCITS ETF (Acc),,,False,True,2026-12-23,99,0,1,0,0
+qus5-gy,IE000FJJZA01,State Street® SPDR® S&P 500 Quality Aristocrats UCITS ETF (Acc),,,False,True,2026-12-23,100,0,1,0,0
+r2eh-fp,IE000WFBC0W4,State Street® SPDR® Russell 2000 U.S. Small Cap EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,1905,0,1,0,0
+s9gf-gy,IE000KKPN9G6,State Street Ninety One Global Franchise Active Equity UCITS ETF (Acc),,,False,False,2026-12-23,31,0,1,0,0
+saql-gy,IE0002LI4M98,State Street Saudi Arabia Enhanced Active Equity UCITS ETF (Acc),,,False,True,2026-12-23,71,0,1,0,0
+saue-im,IE000EA7I2N5,State Street® SPDR® J.P. Morgan Saudi Arabia Aggregate Bond USD Base CCY Hdg to EUR UCITS ETF (Acc),,,False,True,2026-12-23,78,0,1,0,0
+sawe-im,IE000BRX9DZ0,State Street All World Enhanced Active Equity UCITS ETF (Acc),8,"controversial_weapons,thermal_coal,tobacco,ungc_conduct",False,True,2026-12-23,441,1,0,0,5
+scobx-i2,IE000M8NCUC9,State Street® SPDR® Commodity GBP Hdg UCITS ETF (Acc),,,False,True,2026-12-23,33,0,1,0,0
+scom-gy,IE0006HIE7H2,State Street® SPDR® Commodity UCITS ETF (Acc),,,False,True,2026-12-23,33,0,1,0,0
+seap-im,LU3121015484,State Street Europe Small Cap Screened Equity Fund - UCITS ETF,8,controversial_weapons,True,True,2026-12-23,216,0,0,0,0
+secm-im,LU3121015302,State Street Emerging Markets Systematic Equity Tilted Enhanced Fund - UCITS ETF,8,"controversial_weapons,tobacco",False,True,2026-12-23,444,0,0,0,0
+seghx-i2,IE0005HG1US8,State Street® SPDR® Bloomberg 0-3 Year Euro Corporate Bond GBP Hdg UCITS ETF (Dist),,,False,True,2026-12-23,1619,0,1,0,0
+sehax-i2,IE000P4KWPY3,State Street® SPDR® Bloomberg 0-3 Year Euro Corporate Bond USD Hdg UCITS ETF (Acc),,,False,True,2026-12-23,1619,0,1,0,0
+sehdx-i2,IE000CLH1Z98,State Street® SPDR® Bloomberg 0-3 Year Euro Corporate Bond USD Hdg UCITS ETF (Dist),,,False,True,2026-12-23,1619,0,1,0,0
+semr-im,LU3121015211,State Street Emerging Markets Screened Enhanced Equity Fund - UCITS ETF,8,controversial_weapons,True,True,2026-12-23,564,0,0,13,0
+sepe-im,LU3121015567,State Street Europe Screened Enhanced Equity Fund - UCITS ETF,8,controversial_weapons,True,True,2026-12-23,217,0,0,1,0
+seua-gy,IE000IUNJSL2,State Street® SPDR® Bloomberg 0-3 Year Euro Corporate Bond UCITS ETF (Acc),,,False,True,2026-12-23,1619,0,1,0,0
+seza-im,LU3121015138,State Street EMU Screened Equity Fund - UCITS ETF,8,controversial_weapons,True,True,2026-12-23,105,0,0,0,0
+sgbe-im,LU3121015641,State Street Global Screened Enhanced Equity Fund - UCITS ETF,8,"controversial_weapons,thermal_coal,tobacco,ungc_conduct",True,True,2026-12-23,515,2,0,0,6
+sghy-im,LU3357226557,State Street Global High Yield Bond Screened Index Fund - UCITS ETF,8,,True,True,2026-12-23,2384,0,0,0,1
+sjhyx-i2,IE0004TYCC17,State Street® SPDR® Bloomberg U.S. High Yield Corporate Scored UCITS ETF (Acc),8,,False,True,2026-12-23,599,0,0,0,1
+skeu-gy,IE0009BK4OZ6,State Street Kempen Europe ex-UK Small Cap Active Equity UCITS ETF (Acc),,,False,False,2026-12-23,54,0,1,0,0
+skus-gy,IE000QQRIWN4,State Street Kempen US Small Cap Active Equity UCITS ETF (Acc),,,False,False,2026-12-23,62,0,1,0,0
+smc-fp,IE00BKWQ0M75,State Street® SPDR® MSCI Europe Small Cap UCITS ETF,,,False,True,2026-12-23,824,0,1,0,0
+spf1-gy,IE00BDT6FP91,State Street® SPDR® FTSE Global Convertible Bond EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,409,0,1,0,0
+spf2-gy,IE00BDT6FR16,State Street® SPDR® FTSE Global Convertible Bond USD Hdg UCITS ETF (Dist),,,False,True,2026-12-23,409,0,1,0,0
+spfa-gy,IE00BFWFPY67,State Street® SPDR® Bloomberg Emerging Markets Local Bond UCITS ETF (Acc),,,False,True,2026-12-23,621,0,1,0,0
+spfb-gy,IE00BF1QPJ56,State Street® SPDR® Bloomberg Global Aggregate Bond GBP Hdg UCITS ETF (Dist),,,False,True,2026-12-23,9899,0,1,0,0
+spfd-gy,IE00BK8JH525,State Street® SPDR® Bloomberg Emerging Markets Local Bond USD Base CCY Hdg to EUR UCITS ETF (Acc),,,False,True,2026-12-23,621,0,1,0,0
+spfe-gy,IE00BF1QPL78,State Street® SPDR® Bloomberg Global Aggregate Bond EUR Hdg UCITS ETF (Dist),,,False,True,2026-12-23,9899,0,1,0,0
+spff-gy,IE000AQ7A2X6,State Street® SPDR® Bloomberg Global Aggregate Bond EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,9899,0,1,0,0
+spfh-gy,IE000BZ1HVL2,State Street® SPDR® MSCI World EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,1201,0,1,0,0
+spfu-gy,IE00BF1QPH33,State Street® SPDR® Bloomberg Global Aggregate Bond USD Hdg UCITS ETF (Dist),,,False,True,2026-12-23,9899,0,1,0,0
+spfv-gy,IE00BKC94M46,State Street® SPDR® Bloomberg Global Aggregate Bond USD Hdg UCITS ETF (Acc),,,False,True,2026-12-23,9899,0,1,0,0
+spp1-gy,IE00BF1B7389,State Street® SPDR® MSCI All Country World EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,2188,0,1,0,0
+spp2-gy,IE00BF1B7272,State Street® SPDR® MSCI All Country World USD Hdg UCITS ETF (Acc),,,False,True,2026-12-23,2188,0,1,0,0
+spp3-gy,IE00BYSZ5R67,State Street® SPDR® Bloomberg 3-7 Year U.S. Treasury Bond UCITS ETF (Dist),,,False,True,2026-12-23,92,0,1,0,0
+spp5-gy,IE0002H3JQ66,State Street® SPDR® Bloomberg 1-5 Year U.S. Corporate Bond UCITS ETF (Acc),,,False,True,2026-12-23,2723,0,1,0,0
+spp7-gy,IE00BYSZ5T81,State Street® SPDR® Bloomberg 7-10 Year U.S. Treasury Bond UCITS ETF (Dist),,,False,True,2026-12-23,16,0,1,0,0
+sppb-gy,IE000NAFAKL6,State Street® Blackstone Euro AAA CLO USD Hdg UCITS ETF (Acc),,,False,True,2026-12-23,80,0,1,0,0
+sppc-gy,IE000VU9AUN9,State Street® Blackstone Euro AAA CLO UCITS ETF (Acc),,,False,True,2026-12-23,80,0,1,0,0
+sppd-gy,IE00B979GK47,State Street® SPDR® S&P® U.S. Dividend Aristocrats EUR Hdg UCITS ETF (Dist),,,False,True,2026-12-23,154,0,1,0,0
+sppe-gy,IE00BYYW2V44,State Street® SPDR® S&P® 500 EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,504,0,1,0,0
+sppgx-i2,IE00BYYW2S15,State Street® SPDR® S&P® 500 GBP Hdg UCITS ETF (Dist),,,False,True,2026-12-23,504,0,1,0,0
+sppmx-i2,IE0008L7O3Q6,State Street® SPDR® S&P® 500 MXN Hdg UCITS ETF (Acc),,,False,True,2026-12-23,504,0,1,0,0
+sppq-gy,IE00BYTH5602,State Street® SPDR® Bloomberg U.S. High Yield Corporate Scored EUR Hdg UCITS ETF (Acc),8,,False,True,2026-12-23,599,0,0,0,1
+spps-gy,IE00B6YX5H87,State Street® SPDR® Bloomberg 0-3 Year Euro Corporate Scored UCITS ETF (Acc),8,ungc_conduct,False,True,2026-12-23,828,0,0,0,0
+sppu-gy,IE00BLF7VX27,State Street® SPDR® Bloomberg U.S. Corporate Scored UCITS ETF (Acc),8,ungc_conduct,False,True,2026-12-23,1209,0,0,0,0
+sppw-gy,IE00BFY0GT14,State Street® SPDR® MSCI World UCITS ETF (Acc),,,False,True,2026-12-23,1201,0,1,0,0
+sppx-gy,IE00BYSZ5V04,State Street® SPDR® Bloomberg 10+ Year U.S. Treasury Bond UCITS ETF (Dist),,,False,True,2026-12-23,91,0,1,0,0
+sppy-gy,IE00BH4GPZ28,State Street® SPDR® S&P® 500 Leaders UCITS ETF (Acc),8,,True,True,2026-12-23,224,0,0,3,1
+spsa-gy,IE000DD75KQ5,State Street® SPDR® MSCI All Country World Investable Market UCITS ETF (Dist),,,False,True,2026-12-23,5036,0,1,0,0
+spy1-gy,IE00B802KR88,State Street® SPDR® S&P® 500 Low Volatility UCITS ETF (Acc),,,False,True,2026-12-23,100,0,1,0,0
+spy2-gy,IE00BH4GR342,State Street® SPDR® Dow Jones Global Real Estate UCITS ETF (Acc),,,False,True,2026-12-23,220,0,1,0,0
+spy4-gy,IE00B4YBJ215,State Street® SPDR® S&P® 400 U.S. Mid Cap UCITS ETF (Acc),,,False,True,2026-12-23,400,0,1,0,0
+spy5-gy,IE00B6YX5C33,State Street® SPDR® S&P® 500 UCITS ETF (Dist),,,False,True,2026-12-23,504,0,1,0,0
+spya-gy,IE00B466KX20,State Street® SPDR® MSCI EM Asia UCITS ETF,,,False,True,2026-12-23,796,0,1,0,0
+spyd-gy,IE00B6YX5D40,State Street® SPDR® S&P® U.S. Dividend Aristocrats UCITS ETF (Dist),,,False,True,2026-12-23,154,0,1,0,0
+spyf-gy,IE00B7452L46,State Street® SPDR® FTSE UK All Share UCITS ETF (Acc),,,False,True,2026-12-23,495,0,1,0,0
+spyg-gy,IE00B6S2Z822,State Street® SPDR® S&P® UK Dividend Aristocrats UCITS ETF (Dist),,,False,True,2026-12-23,39,0,1,0,0
+spyi-gy,IE00B3YLTY66,State Street® SPDR® MSCI All Country World Investable Market UCITS ETF (Acc),,,False,True,2026-12-23,5036,0,1,0,0
+spyj-gy,IE00B8GF1M35,State Street® SPDR® Dow Jones Global Real Estate UCITS ETF (Dist),,,False,True,2026-12-23,220,0,1,0,0
+spyl-gy,IE000XZSV718,State Street® SPDR® S&P® 500 UCITS ETF (Acc),,,False,True,2026-12-23,504,0,1,0,0
+spym-gy,IE00B469F816,State Street® SPDR® MSCI Emerging Markets UCITS ETF,,,False,True,2026-12-23,1124,0,1,0,0
+spyv-gy,IE00B6YX5B26,State Street® SPDR® S&P® Emerging Markets Dividend Aristocrats UCITS ETF (Dist),,,False,True,2026-12-23,49,0,1,0,0
+spyw-gy,IE00B5M1WJ87,State Street® SPDR® S&P® Euro Dividend Aristocrats UCITS ETF (Dist),,,False,True,2026-12-23,40,0,1,0,0
+spyx-gy,IE00B48X4842,State Street® SPDR® MSCI Emerging Markets Small Cap UCITS ETF,,,False,True,2026-12-23,1734,0,1,0,0
+spyy-gy,IE00B44Z5B48,State Street® SPDR® MSCI All Country World UCITS ETF (Acc),,,False,True,2026-12-23,2188,0,1,0,0
+stk-fp,IE00BKWQ0K51,State Street® SPDR® MSCI Europe Technology UCITS ETF,,,False,True,2026-12-23,17,0,1,0,0
+stn-fp,IE00BKWQ0F09,State Street® SPDR® MSCI Europe Energy UCITS ETF,,,False,True,2026-12-23,12,0,1,0,0
+stp-fp,IE00BKWQ0L68,State Street® SPDR® MSCI Europe Materials UCITS ETF,,,False,True,2026-12-23,27,0,1,0,0
+stq-fp,IE00BKWQ0J47,State Street® SPDR® MSCI Europe Industrials UCITS ETF,,,False,True,2026-12-23,84,0,1,0,0
+str-fp,IE00BKWQ0C77,State Street® SPDR® MSCI Europe Consumer Discretionary UCITS ETF,,,False,True,2026-12-23,35,0,1,0,0
+sts-fp,IE00BKWQ0D84,State Street® SPDR® MSCI Europe Consumer Staples UCITS ETF,,,False,True,2026-12-23,37,0,1,0,0
+stt-fp,IE00BKWQ0N82,State Street® SPDR® MSCI Europe Communication Services UCITS ETF,,,False,True,2026-12-23,15,0,1,0,0
+stu-fp,IE00BKWQ0P07,State Street® SPDR® MSCI Europe Utilities UCITS ETF,,,False,True,2026-12-23,24,0,1,0,0
+stw-fp,IE00BKWQ0H23,State Street® SPDR® MSCI Europe Health Care UCITS ETF,,,False,True,2026-12-23,37,0,1,0,0
+stz-fp,IE00BKWQ0G16,State Street® SPDR® MSCI Europe Financials UCITS ETF,,,False,True,2026-12-23,83,0,1,0,0
+sust-gy,IE00059GZ051,State Street® SPDR® MSCI Resilient Future UCITS ETF (Acc),8,"controversial_weapons,thermal_coal,tobacco",False,True,2026-12-23,201,1,0,0,0
+swgpx-i2,IE0005POVJH8,State Street® SPDR® MSCI World GBP Hdg UCITS ETF (Dist),,,False,True,2026-12-23,1201,0,1,0,0
+swsc-im,IE000F2IX674,State Street® World Small Cap Enhanced Active Equity UCITS ETF (Acc),8,"controversial_weapons,thermal_coal,tobacco,ungc_conduct",False,True,2026-12-23,589,0,0,0,1
+swwd-gy,IE000P60WPS6,State Street® SPDR® MSCI World UCITS ETF (Dist),,,False,True,2026-12-23,1201,0,1,0,0
+syb3-gy,IE00B6YX5F63,State Street® SPDR® Bloomberg 1-3 Year Euro Government Bond UCITS ETF (Dist),,,False,True,2026-12-23,99,0,1,0,0
+syb4-gy,IE00BS7K8821,State Street® SPDR® Bloomberg 3-5 Year Euro Government Bond UCITS ETF (Dist),,,False,True,2026-12-23,84,0,1,0,0
+syb5-gy,IE00B6YX5K17,State Street® SPDR® Bloomberg 1-5 Year Gilt UCITS ETF (Dist),,,False,True,2026-12-23,20,0,1,0,0
+syba-gy,IE00B41RYL63,State Street® SPDR® Bloomberg Euro Aggregate Bond UCITS ETF (Dist),,,False,True,2026-12-23,2722,0,1,0,0
+sybb-gy,IE00B3S5XW04,State Street® SPDR® Bloomberg Euro Government Bond UCITS ETF (Dist),,,False,True,2026-12-23,414,0,1,0,0
+sybc-gy,IE00B3T9LM79,State Street® SPDR® Bloomberg Euro Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,3011,0,1,0,0
+sybd-gy,IE00BC7GZW19,State Street® SPDR® Bloomberg 0-3 Year Euro Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,1619,0,1,0,0
+sybf-gy,IE00BC7GZX26,State Street® SPDR® Bloomberg 0-3 Year U.S. Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,1016,0,1,0,0
+sybg-gy,IE00B3W74078,State Street® SPDR® Bloomberg UK Gilt UCITS ETF (Dist),,,False,True,2026-12-23,70,0,1,0,0
+sybj-gy,IE00B6YX5M31,State Street® SPDR® Bloomberg Euro High Yield Bond UCITS ETF (Dist),,,False,True,2026-12-23,491,0,1,0,0
+sybk-gy,IE00B99FL386,State Street® SPDR® Bloomberg U.S. High Yield Corporate Scored UCITS ETF (Dist),8,,False,True,2026-12-23,599,0,0,0,1
+sybl-gy,IE00B6YX5L24,State Street® SPDR® Bloomberg 15+ Year Gilt UCITS ETF (Dist),,,False,True,2026-12-23,29,0,1,0,0
+sybm-gy,IE00B4613386,State Street® SPDR® Bloomberg Emerging Markets Local Bond UCITS ETF (Dist),,,False,True,2026-12-23,621,0,1,0,0
+sybn-gy,IE00BZ0G8860,State Street® SPDR® Bloomberg 10+ Year U.S. Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,1360,0,1,0,0
+sybq-gy,IE00BCBJF711,State Street® SPDR® Bloomberg 0-5 Year Sterling Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,449,0,1,0,0
+sybr-gy,IE00BYV12Y75,State Street® SPDR® Bloomberg 1-10 Year U.S. Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,2780,0,1,0,0
+sybs-gy,IE00B4694Z11,State Street® SPDR® Bloomberg Sterling Corporate Bond UCITS ETF (Dist),,,False,True,2026-12-23,697,0,1,0,0
+sybt-gy,IE00B44CND37,State Street® SPDR® Bloomberg U.S. Treasury Bond UCITS ETF (Dist),,,False,True,2026-12-23,228,0,1,0,0
+sybu-gy,IE00B459R192,State Street® SPDR® Bloomberg U.S. Aggregate Bond UCITS ETF (Dist),,,False,True,2026-12-23,2539,0,1,0,0
+sybv-gy,IE00BYSZ6062,State Street® SPDR® Bloomberg 10+ Year Euro Government Bond UCITS ETF (Dist),,,False,True,2026-12-23,183,0,1,0,0
+sybw-gy,IE00BC7GZJ81,State Street® SPDR® Bloomberg 1-3 Year U.S. Treasury Bond UCITS ETF (Dist),,,False,True,2026-12-23,96,0,1,0,0
+syby-gy,IE00BZ0G8977,State Street® SPDR® Bloomberg U.S. TIPS UCITS ETF (Dist),,,False,True,2026-12-23,50,0,1,0,0
+sybz-gy,IE00B43QJJ40,State Street® SPDR® Bloomberg Global Aggregate Bond UCITS ETF (Dist),,,False,True,2026-12-23,9899,0,1,0,0
+tipa-im,IE00090GHHQ4,State Street® SPDR® Bloomberg U.S. TIPS UCITS ETF (Acc),,,False,True,2026-12-23,50,0,1,0,0
+tr3mx-i2,IE0009UAO0R2,State Street® SPDR Bloomberg 1-3 Year U.S. Treasury Bond MXN Hdg UCITS ETF (Acc),,,False,True,2026-12-23,96,0,1,0,0
+tr5mx-i2,IE000VYU2NA7,State Street® SPDR® Bloomberg 3-7 Year U.S. Treasury Bond MXN Hdg UCITS ETF (Acc),,,False,True,2026-12-23,92,0,1,0,0
+tra3-im,IE000ZMFFPP4,State Street® SPDR® Bloomberg 1-3 Year U.S. Treasury Bond UCITS ETF (Acc),,,False,True,2026-12-23,96,0,1,0,0
+tra5-im,IE000191HKF0,State Street® SPDR® Bloomberg 3-7 Year U.S. Treasury Bond UCITS ETF (Acc),,,False,True,2026-12-23,92,0,1,0,0
+trax-im,IE000K22VCJ6,State Street® SPDR® Bloomberg 7-10 Year U.S. Treasury Bond UCITS ETF (Acc),,,False,True,2026-12-23,16,0,1,0,0
+tray-im,IE000QB5HJC8,State Street® SPDR® Bloomberg U.S. Treasury Bond UCITS ETF (Acc),,,False,True,2026-12-23,228,0,1,0,0
+trey-im,IE000PCF9772,State Street® SPDR® Bloomberg U.S. Treasury Bond EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,228,0,1,0,0
+trsmx-i2,IE000ZFKFN98,State Street® SPDR® Bloomberg 7-10 Year U.S. Treasury Bond MXN Hdg UCITS ETF (Acc),,,False,True,2026-12-23,16,0,1,0,0
+uagax-i2,IE000OK14N99,State Street® SPDR® Bloomberg U.S. Aggregate Bond UCITS ETF (Acc),,,False,True,2026-12-23,2539,0,1,0,0
+us4d-gy,IE000UYVEVN3,State Street® SPDR® S&P® 400 U.S. Mid Cap UCITS ETF (Dist),,,False,True,2026-12-23,400,0,1,0,0
+us4e-gy,IE000G8WOLX8,State Street® SPDR® S&P® 400 U.S. Mid Cap EUR Hdg UCITS ETF (Dist),,,False,True,2026-12-23,400,0,1,0,0
+usce-na,IE00BFY0GV36,State Street® SPDR® Bloomberg U.S. Corporate Scored EUR Hdg UCITS ETF (Acc),8,,False,True,2026-12-23,1209,0,0,0,1
+wcod-na,IE00BYTRR640,State Street® SPDR® MSCI World Consumer Discretionary UCITS ETF,,,False,True,2026-12-23,112,0,1,0,0
+wcos-na,IE00BYTRR756,State Street® SPDR® MSCI World Consumer Staples UCITS ETF,,,False,True,2026-12-23,86,0,1,0,0
+wdsd-gy,IE000SU1VJ03,State Street® SPDR® MSCI World Small Cap UCITS ETF (Dist),,,False,True,2026-12-23,3660,0,1,0,0
+wfin-na,IE00BYTRR970,State Street® SPDR® MSCI World Financials UCITS ETF,,,False,True,2026-12-23,226,0,1,0,0
+whea-na,IE00BYTRRB94,State Street® SPDR® MSCI World Health Care UCITS ETF,,,False,True,2026-12-23,109,0,1,0,0
+wind-na,IE00BYTRRC02,State Street® SPDR® MSCI World Industrials UCITS ETF,,,False,True,2026-12-23,242,0,1,0,0
+wmat-na,IE00BYTRRF33,State Street® SPDR® MSCI World Materials UCITS ETF,,,False,True,2026-12-23,87,0,1,0,0
+wnrg-na,IE00BYTRR863,State Street® SPDR® MSCI World Energy UCITS ETF,,,False,True,2026-12-23,50,0,1,0,0
+wtch-na,IE00BYTRRD19,State Street® SPDR® MSCI World Technology UCITS ETF,,,False,True,2026-12-23,128,0,1,0,0
+wtel-na,IE00BYTRRG40,State Street® SPDR® MSCI World Communication Services UCITS ETF,,,False,True,2026-12-23,53,0,1,0,0
+wuti-na,IE00BYTRRH56,State Street® SPDR® MSCI World Utilities UCITS ETF,,,False,True,2026-12-23,75,0,1,0,0
+wval-na,IE00BJXRT813,State Street® SPDR® MSCI World Value UCITS ETF (Acc),,,False,True,2026-12-23,350,0,1,0,0
+zpd3-gy,IE00BYTH5S21,State Street® SPDR® S&P® Global Dividend Aristocrats Screened UCITS ETF (Dist),8,,True,True,2026-12-23,93,0,0,0,1
+zpd6-gy,IE00BYTH5R14,State Street® SPDR® S&P® U.S. Dividend Aristocrats Screened UCITS ETF (Dist),8,,True,True,2026-12-23,105,0,0,1,1
+zpd9-gy,IE00BYTH5T38,State Street® SPDR® S&P® Euro Dividend Aristocrats Screened UCITS ETF (Dist),8,,True,True,2026-12-23,41,0,0,0,1
+zpdd-gy,IE00BWBXM278,State Street® SPDR® S&P® U.S. Consumer Discretionary Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,48,0,1,0,0
+zpde-gy,IE00BWBXM492,State Street® SPDR® S&P® U.S. Energy Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,22,0,1,0,0
+zpdf-gy,IE00BWBXM500,State Street® SPDR® S&P® U.S. Financials Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,77,0,1,0,0
+zpdh-gy,IE00BWBXM617,State Street® SPDR® S&P® U.S. Health Care Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,61,0,1,0,0
+zpdi-gy,IE00BWBXM724,State Street® SPDR® S&P® U.S. Industrials Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,83,0,1,0,0
+zpdj-gy,IE00BZ0G8B96,State Street® SPDR® MSCI Japan UCITS ETF,,,False,True,2026-12-23,162,0,1,0,0
+zpdk-gy,IE00BFWFPX50,State Street® SPDR® S&P® U.S. Communication Services Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,22,0,1,0,0
+zpdm-gy,IE00BWBXM831,State Street® SPDR® S&P® U.S. Materials Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,23,0,1,0,0
+zpds-gy,IE00BWBXM385,State Street® SPDR® S&P® U.S. Consumer Staples Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,33,0,1,0,0
+zpdt-gy,IE00BWBXM948,State Street® SPDR® S&P® U.S. Technology Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,76,0,1,0,0
+zpdu-gy,IE00BWBXMB69,State Street® SPDR® S&P® U.S. Utilities Select Sector UCITS ETF (Acc),,,False,True,2026-12-23,30,0,1,0,0
+zpdw-gy,IE00BZ0G8C04,State Street® SPDR® MSCI Japan EUR Hdg UCITS ETF,,,False,True,2026-12-23,162,0,1,0,0
+zpdx-gy,IE00BK5H8015,State Street® SPDR® STOXX Europe 600 SRI UCITS ETF (Acc),8,,True,True,2026-12-23,200,0,0,0,1
+zpr1-gy,IE00BJXRT698,State Street® SPDR® Bloomberg 1-3 Month T-Bill UCITS ETF (Acc),,,False,True,2026-12-23,20,0,1,0,0
+zpr5-gy,IE00BP46NG52,State Street® SPDR® ICE BofA 0-5 Year EM USD Government Bond UCITS ETF (Dist),,,False,True,2026-12-23,175,0,1,0,0
+zpr6-gy,IE00BJL36X53,State Street® SPDR® ICE BofA 0-5 Year EM USD Government Bond EUR Hdg UCITS ETF (Acc),,,False,True,2026-12-23,175,0,1,0,0
+zpra-gy,IE00B9KNR336,State Street® SPDR® S&P® Pan Asia Dividend Aristocrats UCITS ETF (Dist),,,False,True,2026-12-23,94,0,1,0,0
+zprc-gy,IE00BNH72088,State Street® SPDR® FTSE Global Convertible Bond UCITS ETF (Dist),,,False,True,2026-12-23,409,0,1,0,0
+zprd-gy,IE00BD5FCF91,State Street® SPDR® FTSE UK All Share UCITS ETF (Dist),,,False,True,2026-12-23,495,0,1,0,0
+zpre-gy,IE00B910VR50,State Street® SPDR® MSCI EMU UCITS ETF,,,False,True,2026-12-23,210,0,1,0,0
+zprg-gy,IE00B9CQXS71,State Street® SPDR® S&P® Global Dividend Aristocrats UCITS ETF (Dist),,,False,True,2026-12-23,87,0,1,0,0
+zpri-gy,IE00BQWJFQ70,State Street® SPDR® Morningstar Multi-Asset Global Infrastructure UCITS ETF (Dist),,,False,True,2026-12-23,1500,0,1,0,0
+zprl-gy,IE00BFTWP510,State Street® SPDR® EURO STOXX Low Volatility UCITS ETF (Acc),,,False,True,2026-12-23,100,0,1,0,0
+zprm-gy,IE00BJXRT706,State Street® SPDR® Bloomberg 1-3 Month T-Bill MXN Hdg UCITS ETF (Acc),,,False,True,2026-12-23,20,0,1,0,0
+zprp-gy,IE00BSJCQV56,State Street® SPDR® FTSE EPRA Europe ex UK Real Estate UCITS ETF (Acc),,,False,True,2026-12-23,74,0,1,0,0
+zprr-gy,IE00BJ38QD84,State Street® SPDR® Russell 2000 U.S. Small Cap UCITS ETF (Acc),,,False,True,2026-12-23,1905,0,1,0,0
+zprs-gy,IE00BCBJG560,State Street® SPDR® MSCI World Small Cap UCITS ETF (Acc),,,False,True,2026-12-23,3660,0,1,0,0
+zpru-gy,IE00BSPLC520,State Street® SPDR® MSCI USA Value UCITS ETF,,,False,True,2026-12-23,125,0,1,0,0
+zprv-gy,IE00BSPLC413,State Street® SPDR® MSCI USA Small Cap Value Weighted UCITS ETF,,,False,True,2026-12-23,1646,0,1,0,0
+zprw-gy,IE00BSPLC306,State Street® SPDR® MSCI Europe Value UCITS ETF,,,False,True,2026-12-23,125,0,1,0,0
+zprx-gy,IE00BSPLC298,State Street® SPDR® MSCI Europe Small Cap Value Weighted UCITS ETF,,,False,True,2026-12-23,803,0,1,0,0
